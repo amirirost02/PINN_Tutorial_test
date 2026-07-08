@@ -1,0 +1,141 @@
+/* استایل‌های پایه برای کتاب */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', 'IRANSans', 'Tahoma', sans-serif;
+    background: #e8e0d5;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.book {
+    max-width: 700px;
+    width: 100%;
+    background: #fcf9f5;
+    padding: 40px 50px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    border-radius: 4px;
+}
+
+h1, h2 {
+    color: #3d2c1e;
+}
+
+.chapter-title {
+    font-size: 26px;
+    border-bottom: 2px solid #c9b8a6;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 2.2;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: #2d2218;
+}
+
+.formula {
+    text-align: center;
+    background: #f5f0eb;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 6px;
+    direction: ltr;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+table th, table td {
+    border: 1px solid #c9b8a6;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+table th {
+    background: #e8e0d5;
+}
+
+ul {
+    padding-right: 25px;
+    margin: 10px 0;
+}
+
+ul li {
+    line-height: 2;
+}
+
+a {
+    color: #5a3e2e;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.title-page {
+    text-align: center;
+    padding: 30px 0;
+    border-bottom: 2px solid #d4c5b2;
+    margin-bottom: 30px;
+}
+
+.book-title {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.book-author {
+    font-size: 18px;
+    color: #5a4a3a;
+}
+
+.book-publisher {
+    font-size: 14px;
+    color: #9a8a7a;
+}
+
+.toc {
+    background: #f5f0eb;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.toc-title {
+    text-align: center;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #d4c5b2;
+    padding-bottom: 8px;
+}
+
+.toc ul {
+    list-style: none;
+    padding: 0;
+}
+
+.toc ul li {
+    padding: 6px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+.footer-note {
+    text-align: center;
+    margin-top: 30px;
+    color: #7a6b5e;
+}
+
+img {
+    display: block;
+    margin: 10px auto;
+}
